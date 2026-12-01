@@ -1,0 +1,96 @@
+ 2026-11-17 23:13:39: Logging to stdout enabled
+ 2026-11-17 23:13:39: Initialising aMuleD 3.2.0 compiled with wxBase v3.2.12 and Boost 1.83
+ 2026-11-17 23:13:39: Checking if there is an instance already running...
+ 2026-11-17 23:13:39: No other instances are running.
+ 2026-11-17 23:13:39: Creditfile loaded, 8 clients are known
+ 2026-11-17 23:13:39: *** TCP socket (ECServer) listening on 0.0.0.0:4712
+ 2026-11-17 23:13:39: Created Server UDP-Socket at port 4665
+ 2026-11-17 23:13:39: ListenSocket: Ok.
+ 2026-11-17 23:13:39: Created Client UDP-Socket at port 4672
+ 2026-11-17 23:13:39: Loading server.met file: /home/amule/.aMule/server.met
+!2026-11-17 23:13:39: 19 servers in server.met found
+ 2026-11-17 23:13:39: Loading temp files from /downloads/temp.
+ 2026-11-17 23:13:39: All PartFiles Loaded.
+ 2026-11-17 23:13:39: No part files found
+ 2026-11-17 23:13:39: Reloading shared files...
+ 2026-11-17 23:13:39: Found 0 known shared files
+ 2026-11-17 23:13:39: Download new geoip.mmdb from https://download.db-ip.com
+ 2026-11-17 23:13:39: amuled: OnInit - starting timer
+ 2026-11-17 23:13:39: Asio thread 1 started
+ 2026-11-17 23:13:39: Asio thread 2 started
+ 2026-11-17 23:13:39: Asio thread 4 started
+ 2026-11-17 23:13:39: Asio thread 3 started
+ 2026-11-17 23:13:39: Loading IP filters 'ipfilter.dat' and 'ipfilter_static.dat'.
+ 2026-11-17 23:13:40: Loaded 176176 IP-ranges from '/home/amule/.aMule/ipfilter.dat'.
+ 2026-11-17 23:13:40: Loaded 0 IP-ranges from '/home/amule/.aMule/ipfilter_static.dat'.
+ 2026-11-17 23:13:40: IP filter is ready
+!2026-11-17 23:13:40: Connecting
+ 2026-11-17 23:13:40: Connecting to eMule Sunrise (176.123.5.89 - 176.123.5.89:4725) using protocol obfuscation.
+ 2026-11-17 23:13:40: Read 151 Kad contacts
+!2026-11-17 23:13:40: Kad started.
+ 2026-11-17 23:13:41: Connecting to emule-qt.org - eNode (176.125.242.230 - 176.125.242.230:5565) using protocol obfuscation.
+ 2026-11-17 23:13:41: Connected to eMule Sunrise (176.123.5.89:4725), sending login request
+ 2026-11-17 23:13:41: Connected to emule-qt.org - eNode (176.125.242.230:5565), sending login request
+!2026-11-17 23:13:41: Connected to Kad (firewalled)
+ 2026-11-17 23:13:42: WARNING: eMule Sunrise (176.123.5.89:4725) - NG : Your 4662 port is not reachable. Please review your network config.
+!2026-11-17 23:13:42: Obfuscated connection established on: eMule Sunrise (176.123.5.89:4725)
+!2026-11-17 23:13:42: Connected to eMule Sunrise with LowID
+ 2026-11-17 23:13:42: New clientid is 1928682
+!2026-11-17 23:13:42: WARNING: You have received Low-ID!
+ 2026-11-17 23:13:42: 	Most likely this is because you're behind a firewall or router.
+ 2026-11-17 23:13:42: 	For more information, please refer to https://amule-org.github.io/docs
+ 2026-11-17 23:13:42: ServerMessage: server version 17.15 (lugdunum)
+ 2026-11-17 23:13:42: ServerMessage: Welcome to eMule Sunrise!
+ 2026-11-17 23:13:42: ServerMessage: Disclaimer: This server is indexing file-hashes only, does not contains any files and
+ 2026-11-17 23:13:42: ServerMessage: it is not directly involved in the exchange of files between users of P2P network.
+ 2026-11-17 23:13:42: ServerMessage: Administration of server is not responsible for the contents of files
+ 2026-11-17 23:13:42: ServerMessage: shared by users connected to the server. Please do not share
+ 2026-11-17 23:13:42: ServerMessage: copyrighted material, DRM protected media, viruses or other harmful files!
+ 2026-11-17 23:13:44: New external connection accepted
+ 2026-11-17 23:13:44: Connecting client: amuleapi 3.2.0
+ 2026-11-17 23:13:44: Access granted.
+ 2026-11-17 23:13:52: Downloaded https://download.db-ip.com (4205904 bytes)
+ 2026-11-17 23:13:52: Successfully updated geoip.mmdb
+ 2026-11-17 23:13:54: Downloaded https://upd.emule-security.org (2957112 bytes)
+ 2026-11-17 23:13:54: Successfully updated ipfilter.dat
+ 2026-11-17 23:13:54: Loading IP filters 'ipfilter.dat' and 'ipfilter_static.dat'.
+ 2026-11-17 23:13:54: Loaded 176176 IP-ranges from '/home/amule/.aMule/ipfilter.dat'.
+ 2026-11-17 23:13:54: Loaded 0 IP-ranges from '/home/amule/.aMule/ipfilter_static.dat'.
+ 2026-11-17 23:13:54: IP filter is ready
+!2026-11-17 23:16:31: Disconnected from eD2k
+ 2026-11-17 23:16:31: Connecting to emule-qt.org - eNode (176.125.242.230 - 176.125.242.230:5565) using protocol obfuscation.
+ 2026-11-17 23:16:32: Connected to emule-qt.org - eNode (176.125.242.230:5565), sending login request
+ 2026-11-17 23:16:33: ServerMessage: You have LowID. This limits your connectivity with other clients and causes slower downloads. Please open your connection options to forward ports. Alternatively try a VPN service with port forwarding https://airvpn.org/?referred_by=856500
+ 2026-11-17 23:16:33: ServerMessage: Welcome to eNode-go server!
+ 2026-11-17 23:16:33: ServerMessage: Get eMule-Qt, the modern open-source ed2k client: https://emule-qt.org/
+ 2026-11-17 23:16:33: ServerMessage: Available for Windows, MacOS and Linux! Supports IPv6 and Usenet downloads.
+ 2026-11-17 23:16:33: ServerMessage: VPN with HighID https://airvpn.org/?referred_by=856500
+ 2026-11-17 23:16:33: ServerMessage: ``````````````````````````````````````````````````````````````````````````````````````````
+ 2026-11-17 23:16:33: ServerMessage: ``````````````$$``````$$``````````````$$$$````````````````````````````$$$$$$``````$$``````
+ 2026-11-17 23:16:33: ServerMessage: ``````````````$$$$``$$$$````````````````$$``````````````````````````$$``````$$````$$``````
+ 2026-11-17 23:16:33: ServerMessage: ````$$$$$$````$$``$$``$$``$$``````$$````$$``````$$$$$$``````````````$$``````$$``$$$$$$$$``
+ 2026-11-17 23:16:33: ServerMessage: ``$$``````$$``$$``$$``$$``$$``````$$````$$````$$``````$$``$$$$$$$$``$$``````$$````$$``````
+ 2026-11-17 23:16:33: ServerMessage: ``$$$$$$$$$$``$$``````$$``$$``````$$````$$````$$$$$$$$$$````````````$$``$$``$$````$$``````
+ 2026-11-17 23:16:33: ServerMessage: ``$$``````````$$``````$$``$$````$$$$````$$````$$````````````````````$$````$$``````$$``$$``
+ 2026-11-17 23:16:33: ServerMessage: ````$$$$$$````$$``````$$````$$$$``$$``$$$$$$````$$$$$$````````````````$$$$``$$``````$$````
+ 2026-11-17 23:16:33: ServerMessage: ``````````````````````````````````````````````````````````````````````````````````````````
+ 2026-11-17 23:16:34: ServerMessage: server version eNode-go v0.5.25 (17.15)
+!2026-11-17 23:16:34: Obfuscated connection established on: emule-qt.org - eNode (176.125.242.230:5565)
+!2026-11-17 23:16:34: Connected to emule-qt.org - eNode with LowID
+ 2026-11-17 23:16:34: New clientid is 3940336
+!2026-11-17 23:16:34: WARNING: You have received Low-ID!
+ 2026-11-17 23:16:34: 	Most likely this is because you're behind a firewall or router.
+ 2026-11-17 23:16:34: 	For more information, please refer to https://amule-org.github.io/docs
+!2026-11-17 23:18:19: Downloading 蒼井そら Sora Aoi (蒼井空 苍井空) SOE-422 Uncensored 无码流出 無碼流出.mp4
+!2026-11-17 23:18:29: Downloading SOE-422(uncensored)苍井空 无码流出 蒼井そら(蒼井空) 轟沈アクメ 無碼流出.mp4
+ 2026-11-17 23:27:11: External connection closed.
+ 2026-11-17 23:27:11: Wrote 161 Kad contacts
+!2026-11-17 23:27:11: Kad stopped.
+!2026-11-17 23:27:11: Disconnected from Kad
+!2026-11-17 23:27:11: Disconnected from eD2k
+ 2026-11-17 23:27:11: Now, exiting main app...
+ 2026-11-17 23:27:11: aMule OnExit: Terminating core.
+ 2026-11-17 23:27:11: Saving PartFile 1 of 2
+ 2026-11-17 23:27:11: Saving PartFile 2 of 2
+ 2026-11-17 23:27:11: All PartFiles Saved.
+ 2026-11-17 23:27:11: aMule shutdown completed.

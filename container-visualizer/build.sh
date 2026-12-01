@@ -1,0 +1,1 @@
+container build -t audio-visualizer:latest .

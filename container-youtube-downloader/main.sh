@@ -12,6 +12,6 @@ container run --rm \
   -v "$URL_FILE:/urls.txt" \
   ytdl:24.04 \
   -P /downloads \
-  -f "628+140" \
+  -f "135+140" \
   --merge-output-format mp4 \
   -a /urls.txt

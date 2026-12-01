@@ -1,0 +1,126 @@
+ 2026-11-17 11:55:02: Logging to stdout enabled
+ 2026-11-17 11:55:02: Initialising aMuleD 3.2.0 compiled with wxBase v3.2.12 and Boost 1.83
+ 2026-11-17 11:55:02: Checking if there is an instance already running...
+ 2026-11-17 11:55:02: No other instances are running.
+!2026-11-17 11:55:02: ERROR: Info  --- This is the first time you run aMule 3.2.0 ---
+!2026-11-17 11:55:02: More information, support and new releases can found at our homepage,
+!2026-11-17 11:55:02: at https://amule-org.github.io, or in our IRC channel #aMule at irc.libera.chat.
+!2026-11-17 11:55:02: Feel free to report any bugs to https://github.com/amule-org/amule/issues
+ 2026-11-17 11:55:02: No 'cryptkey.dat' file found, creating.
+ 2026-11-17 11:55:02: *** TCP socket (ECServer) listening on 0.0.0.0:4712
+ 2026-11-17 11:55:02: Created Server UDP-Socket at port 4665
+ 2026-11-17 11:55:02: ListenSocket: Ok.
+ 2026-11-17 11:55:02: Created Client UDP-Socket at port 4672
+ 2026-11-17 11:55:02: Loading server.met file: /home/amule/.aMule/server.met
+ 2026-11-17 11:55:02: Server.met file not found!
+ 2026-11-17 11:55:02: Loading temp files from /downloads/temp.
+ 2026-11-17 11:55:02: All PartFiles Loaded.
+ 2026-11-17 11:55:02: No part files found
+ 2026-11-17 11:55:02: Reloading shared files...
+ 2026-11-17 11:55:02: Found 0 known shared files
+ 2026-11-17 11:55:02: Start downloading server list from https://upd.emule-security.org
+ 2026-11-17 11:55:02: Download new geoip.mmdb from https://download.db-ip.com
+ 2026-11-17 11:55:02: amuled: OnInit - starting timer
+ 2026-11-17 11:55:02: Asio thread 1 started
+ 2026-11-17 11:55:02: Asio thread 2 started
+ 2026-11-17 11:55:02: Asio thread 4 started
+ 2026-11-17 11:55:02: Asio thread 3 started
+ 2026-11-17 11:55:02: Loading IP filters 'ipfilter.dat' and 'ipfilter_static.dat'.
+ 2026-11-17 11:55:02: Loaded 0 IP-ranges from '/home/amule/.aMule/ipfilter.dat'.
+ 2026-11-17 11:55:02: Loaded 0 IP-ranges from '/home/amule/.aMule/ipfilter_static.dat'.
+ 2026-11-17 11:55:02: IP filter is ready
+!2026-11-17 11:55:02: Connecting
+!2026-11-17 11:55:02: No valid servers to which to connect found in server list
+!2026-11-17 11:55:02: No contacts found, please bootstrap, or download a nodes.dat file.
+!2026-11-17 11:55:02: Kad started.
+ 2026-11-17 11:55:07: New external connection accepted
+ 2026-11-17 11:55:07: Connecting client: amuleapi 3.2.0
+ 2026-11-17 11:55:07: Access granted.
+ 2026-11-17 11:55:09: Downloaded https://upd.emule-security.org (3172 bytes)
+ 2026-11-17 11:55:09: Loading server.met file: /home/amule/.aMule/server.met.download
+!2026-11-17 11:55:09: 19 servers in server.met found
+ 2026-11-17 11:55:09: Finished downloading the server list from https://upd.emule-security.org
+ 2026-11-17 11:55:09: Connecting to eMule Sunrise (176.123.5.89 - 176.123.5.89:4725) using protocol obfuscation.
+ 2026-11-17 11:55:09: Downloaded https://upd.emule-security.org (6608 bytes)
+ 2026-11-17 11:55:09: Only 0 Kad contacts available, nodes.dat not written
+ 2026-11-17 11:55:09: Read 151 Kad contacts
+ 2026-11-17 11:55:09: Connected to eMule Sunrise (176.123.5.89:4725), sending login request
+ 2026-11-17 11:55:10: Connecting to emule-qt.org - eNode (176.125.242.230 - 176.125.242.230:5565) using protocol obfuscation.
+ 2026-11-17 11:55:10: Connected to emule-qt.org - eNode (176.125.242.230:5565), sending login request
+!2026-11-17 11:55:10: Connected to Kad (firewalled)
+ 2026-11-17 11:55:10: WARNING: eMule Sunrise (176.123.5.89:4725) - NG : Your 4662 port is not reachable. Please review your network config.
+!2026-11-17 11:55:10: Obfuscated connection established on: eMule Sunrise (176.123.5.89:4725)
+!2026-11-17 11:55:10: Connected to eMule Sunrise with LowID
+ 2026-11-17 11:55:10: New clientid is 1536058
+!2026-11-17 11:55:10: WARNING: You have received Low-ID!
+ 2026-11-17 11:55:10: 	Most likely this is because you're behind a firewall or router.
+ 2026-11-17 11:55:10: 	For more information, please refer to https://amule-org.github.io/docs
+ 2026-11-17 11:55:10: ServerMessage: server version 17.15 (lugdunum)
+ 2026-11-17 11:55:10: ServerMessage: Welcome to eMule Sunrise!
+ 2026-11-17 11:55:10: ServerMessage: Disclaimer: This server is indexing file-hashes only, does not contains any files and
+ 2026-11-17 11:55:10: ServerMessage: it is not directly involved in the exchange of files between users of P2P network.
+ 2026-11-17 11:55:10: ServerMessage: Administration of server is not responsible for the contents of files
+ 2026-11-17 11:55:10: ServerMessage: shared by users connected to the server. Please do not share
+ 2026-11-17 11:55:10: ServerMessage: copyrighted material, DRM protected media, viruses or other harmful files!
+ 2026-11-17 11:55:12: Downloaded https://download.db-ip.com (4205904 bytes)
+ 2026-11-17 11:55:12: Successfully updated geoip.mmdb
+ 2026-11-17 11:55:12: Downloaded https://upd.emule-security.org (2957112 bytes)
+ 2026-11-17 11:55:12: Successfully updated ipfilter.dat
+ 2026-11-17 11:55:12: Loading IP filters 'ipfilter.dat' and 'ipfilter_static.dat'.
+ 2026-11-17 11:55:12: Loaded 176176 IP-ranges from '/home/amule/.aMule/ipfilter.dat'.
+ 2026-11-17 11:55:12: Loaded 0 IP-ranges from '/home/amule/.aMule/ipfilter_static.dat'.
+ 2026-11-17 11:55:12: IP filter is ready
+!2026-11-17 11:57:17: Downloading 新世纪福音战士.-.宇多田光.-[NEON.GENESIS.EVANGELION.-.Utada.Hikaru.-.Beautiful.World.Kiss&Cry].专辑.(WAV).[0AB6E1EE].rar
+ 2026-11-17 12:02:20: Search timed out: the server did not answer.
+ 2026-11-17 12:03:09: Search timed out: the server did not answer.
+ 2026-11-17 12:03:42: Search timed out: the server did not answer.
+!2026-11-17 12:04:38: Disconnected from eD2k
+ 2026-11-17 12:04:38: Server hostname notified
+ 2026-11-17 12:04:38: Connecting to emule-qt.org - eNode (176.125.242.230 - 176.125.242.230:5565) using protocol obfuscation.
+ 2026-11-17 12:04:38: Connected to emule-qt.org - eNode (176.125.242.230:5565), sending login request
+ 2026-11-17 12:04:43: ServerMessage: You have LowID. This limits your connectivity with other clients and causes slower downloads. Please open your connection options to forward ports. Alternatively try a VPN service with port forwarding https://airvpn.org/?referred_by=856500
+ 2026-11-17 12:04:43: ServerMessage: Welcome to eNode-go server!
+ 2026-11-17 12:04:43: ServerMessage: Get eMule-Qt, the modern open-source ed2k client: https://emule-qt.org/
+ 2026-11-17 12:04:43: ServerMessage: Available for Windows, MacOS and Linux! Supports IPv6 and Usenet downloads.
+ 2026-11-17 12:04:43: ServerMessage: VPN with HighID https://airvpn.org/?referred_by=856500
+ 2026-11-17 12:04:43: ServerMessage: ``````````````````````````````````````````````````````````````````````````````````````````
+ 2026-11-17 12:04:43: ServerMessage: ``````````````$$``````$$``````````````$$$$````````````````````````````$$$$$$``````$$``````
+ 2026-11-17 12:04:43: ServerMessage: ``````````````$$$$``$$$$````````````````$$``````````````````````````$$``````$$````$$``````
+ 2026-11-17 12:04:43: ServerMessage: ````$$$$$$````$$``$$``$$``$$``````$$````$$``````$$$$$$``````````````$$``````$$``$$$$$$$$``
+ 2026-11-17 12:04:43: ServerMessage: ``$$``````$$``$$``$$``$$``$$``````$$````$$````$$``````$$``$$$$$$$$``$$``````$$````$$``````
+ 2026-11-17 12:04:43: ServerMessage: ``$$$$$$$$$$``$$``````$$``$$``````$$````$$````$$$$$$$$$$````````````$$``$$``$$````$$``````
+ 2026-11-17 12:04:43: ServerMessage: ``$$``````````$$``````$$``$$````$$$$````$$````$$````````````````````$$````$$``````$$``$$``
+ 2026-11-17 12:04:43: ServerMessage: ````$$$$$$````$$``````$$````$$$$``$$``$$$$$$````$$$$$$````````````````$$$$``$$``````$$````
+ 2026-11-17 12:04:43: ServerMessage: ``````````````````````````````````````````````````````````````````````````````````````````
+ 2026-11-17 12:04:43: ServerMessage: server version eNode-go v0.5.25 (17.15)
+!2026-11-17 12:04:43: Obfuscated connection established on: emule-qt.org - eNode (176.125.242.230:5565)
+!2026-11-17 12:04:43: Connected to emule-qt.org - eNode with LowID
+ 2026-11-17 12:04:43: New clientid is 16272316
+!2026-11-17 12:04:43: WARNING: You have received Low-ID!
+ 2026-11-17 12:04:43: 	Most likely this is because you're behind a firewall or router.
+ 2026-11-17 12:04:43: 	For more information, please refer to https://amule-org.github.io/docs
+!2026-11-17 12:06:03: Downloading [AV]东京热 tokyo hot 新片 超美禁忌 成人 熟女 巨乳 潮吹 一本道 偷拍 兽交 无码 墟视 妓女 性爱 淫荡 美女 中.avi
+ 2026-11-17 12:08:17: Deleting file: 新世纪福音战士.-.宇多田光.-[NEON.GENESIS.EVANGELION.-.Utada.Hikaru.-.Beautiful.World.Kiss&Cry].专辑.(WAV).[0AB6E1EE].rar
+ 2026-11-17 12:08:17: Suspending upload of file: C6BEDA49CB1EFB0504C024351C3D7516
+!2026-11-17 12:08:17: KnownFileList: Path index: no entry under '/downloads/temp/新世纪福音战士.-.宇多田光.-[NEON.GENESIS.EVANGELION.-.Utada.Hikaru.-.Beautiful.World.Kiss&Cry].专辑.(WAV).[0AB6E1EE].rar' to erase for a file being removed from shares; the index may be out of step with the file's path
+!2026-11-17 12:12:43: Downloading [FC2PPV] 785172 Soe-422 苍井空 蒼井そら (蒼井空) 无码流出.mp4
+ 2026-11-17 12:17:17: Deleting file: [FC2PPV] 785172 Soe-422 苍井空 蒼井そら (蒼井空) 无码流出.mp4
+ 2026-11-17 12:17:17: Suspending upload of file: 94E9719CA16CC991DE69A4FB62E5CF3C
+!2026-11-17 12:17:17: KnownFileList: Path index: no entry under '/downloads/temp/[FC2PPV] 785172 Soe-422 苍井空 蒼井そら (蒼井空) 无码流出.mp4' to erase for a file being removed from shares; the index may be out of step with the file's path
+!2026-11-17 12:21:18: Downloading [東京熱]福澤京子-超級漂亮 - 無碼 成人 A片 全裸 日本 SEX 女優 SOD 一本道 精選 (by 分享大隊).mpg
+!2026-11-17 12:21:40: Downloading 从女高中生到年轻人妻,让人心跳的大运动会 - 全裸 无码 日本 Sex 女优 Sod 一本道 珍藏 (By 钟欣桦 制作 Doris 小静 精选).avi
+!2026-11-17 12:21:52: Downloading @[1Pondo 一本道] - 百多えみり (水川スミレ,水稀みり) - なんで百多えみりはこんなにエッチなの？ (無碼).mp4
+ 2026-11-17 12:31:13: Deleting file: [AV]东京热 tokyo hot 新片 超美禁忌 成人 熟女 巨乳 潮吹 一本道 偷拍 兽交 无码 墟视 妓女 性爱 淫荡 美女 中.avi
+ 2026-11-17 12:31:13: Suspending upload of file: 5B081FE1AD1EC708383E3EF26358954A
+ 2026-11-17 12:31:18: Deleting file: [東京熱]福澤京子-超級漂亮 - 無碼 成人 A片 全裸 日本 SEX 女優 SOD 一本道 精選 (by 分享大隊).mpg
+ 2026-11-17 12:31:18: Suspending upload of file: 0AA93B99E8C4C46AA121EF848BFB1E0A
+ 2026-11-17 12:31:23: Deleting file: 从女高中生到年轻人妻,让人心跳的大运动会 - 全裸 无码 日本 Sex 女优 Sod 一本道 珍藏 (By 钟欣桦 制作 Doris 小静 精选).avi
+ 2026-11-17 12:31:23: Suspending upload of file: A6A2EC5FB3D8FF8262D2EAF84EAB32EB
+!2026-11-17 12:31:23: KnownFileList: Path index: no entry under '/downloads/temp/从女高中生到年轻人妻,让人心跳的大运动会 - 全裸 无码 日本 Sex 女优 Sod 一本道 珍藏 (By 钟欣桦 制作 Doris 小静 精选).avi' to erase for a file being removed from shares; the index may be out of step with the file's path
+ 2026-11-17 13:19:56: Hashing downloaded file: @[1Pondo 一本道] - 百多えみり (水川スミレ,水稀みり) - なんで百多えみりはこんなにエッチなの？ (無碼).mp4
+ 2026-11-17 13:19:59: Suspending upload of file: 0DB2D117A0F71C57A19416E81552C951
+ 2026-11-17 13:19:59: Resuming uploads of file: 0DB2D117A0F71C57A19416E81552C951
+!2026-11-17 13:19:59: Finished downloading: @[1Pondo 一本道] - 百多えみり (水川スミレ,水稀みり) - なんで百多えみりはこんなにエッチなの？ (無碼).mp4
+ 2026-11-17 13:19:59: Extracting media metadata with ffprobe: /downloads/incoming/@[1Pondo 一本道] - 百多えみり (水川スミレ,水稀みり) - なんで百多えみりはこんなにエッチなの？ (無碼).mp4
+ 2026-11-17 13:47:53: Suspending upload of file: 0DB2D117A0F71C57A19416E81552C951
+ 2026-11-17 13:47:53: Deleted '/downloads/incoming/@[1Pondo 一本道] - 百多えみり (水川スミレ,水稀みり) - なんで百多えみりはこんなにエッチなの？ (無碼).mp4' from disk.
